@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+<p> Welcome! Please login:</p>
+
+<form>
+    <label for="usernameInput">Username:</label><input type="text" id="usernameInput"/><br/>
+    <label for="passwordInput">Password:</label><input type="password" id="passwordInput"/><br/>
+    <p id="Message"></p>
+    <br/><br/>
+    <input type="button" value="Login" onclick="validateLoginForm()"/><br/>
+    <!-- The following line is commented out because it was not working as expected -->
+    <!-- <a href="#" onclick="validateLoginForm">Login</a> --> 
+</form>
+
+    <script>
+        // Function to validate the login form
+        function validateLoginForm() {
+            var username = document.getElementById("usernameInput").value;
+            var password = document.getElementById("passwordInput").value;
+
+            checkUserCreds(username, password);
+  
+        }
+        function checkUserCreds(username, password) {
+            // Simulate a simple check for username and password
+           var validUsername = "user";
+           var validPassword = "123";
+
+            if (username == validUsername && password == validPassword) {
+                document.getElementById("Message").innerHTML = "Correct. Logging in...";
+            } 
+            else {
+                document.getElementById("Message").innerHTML = "Incorrect username or password. Please try again.";
+            }
+           
+        }
+    </script>
+    
+</body>
+</html>

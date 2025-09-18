@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <p id="outputText"> </p>
+
+    <script>
+
+        var text1= "four";
+        var text2= "5";
+
+        var num1 = stringToNumber(text1);
+        var num2 = stringToNumber(text2);
+
+        if(isNaN(num1) || isNaN(num2)) {
+            document.getElementById("outputText").innerHTML = "One or both of the inputs are not valid numbers.Please try again";
+        } else {
+            document.getElementById("outputText").innerHTML = "The sum of " + num1 + " and " + num2 + " is: " + (num1 + num2);
+             // The output will be "The sum of 4 and 5 is: 45" because text1 and text2 are strings, so they are concatenated instead of added as numbers.
+        }
+
+        function stringToNumber(text) {
+            // This function converts a string to a number
+            return parseInt(text);
+        }
+
+    </script>
+    
+</body>
+</html>

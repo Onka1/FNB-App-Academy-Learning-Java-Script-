@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" type="text/css" href="styles.css">
+  
+</head>
+<body>
+    <h1 id="Heading1">Hello</h1>
+    <p id="Paragraph1">Everyone</p>
+    <p id="Paragraph2">A sum test</p>
+    <p id="Paragraph3"></p>
+    <p id="Paragraph4"></p>
+
+    <script>
+
+        var text1;
+        var text2;
+        var sum;
+        var text3;
+        text1 = "Hello Everone on planet Earth!";
+        text2 = "I love learning JavaScript!";
+        sum = 5 + 3;
+        text3 = " JavaScript is awesome."; 
+
+        var numA = 7;
+        var numB = 10;
+
+
+
+       /* document.getElementById("Heading1").innerHTML = "Welcome to My Page";
+        document.getElementById("Paragraph1").innerHTML = "This is a simple HTML page with JavaScript.";
+        document.getElementById("Paragraph2").innerHTML = "Let's perform a sum: 5 + 3 = " + (5 + 3);*/
+
+        document.getElementById("Heading1").innerHTML = text1;
+        document.getElementById("Paragraph1").innerHTML = text2;
+        document.getElementById("Paragraph2").innerHTML = "Let's perform a sum: 5 + 3 = " + sum;
+        document.getElementById("Paragraph3").innerHTML = (text2 + text3);
+        document.getElementById("Paragraph4").innerHTML = ("The answer is:" + numA * numB);
+
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <p id="outputText"></p>
+    
+    <script>
+        var someVariable=100; // Global variable, accessible throughout the script
+        // The variable 'someVariable' is declared globally, so it can be accessed inside the function
+        someFunction(); // Call the function to execute it
+        // This function demonstrates variable scope in JavaScript
+        function someFunction() {
+            // var someVariable = 100; // Local variable, only accessible within this function
+
+            // document.getElementById("outputText").innerHTML = "The value of someVariable is: " + someVariable;
+        }
+        document.getElementById("outputText").innerHTML = "The value of someVariable is: " + someVariable; //works because someVariable is global
+        // The output will be "The value of someVariable is: 100"
+
+    </script>
+</body>
+</html>
